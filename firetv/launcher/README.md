@@ -4,6 +4,13 @@ Dark, ad-free home screen: big 12-hour clock, your apps in your order, input swi
 Settings shortcut. ~45 KB APK, no libraries beyond the Kotlin standard library.
 
 Default order: Netflix, HBO Max, Paramount+, Prime Video, YouTube, Crunchyroll.
+Up to 6 apps show as 3 big columns; 7–8 switch to 4 columns; more scroll.
+
+![Omni Home](docs/preview.png)
+
+Tested on an Android TV 9 (API 28) emulator: layout, D-pad focus, reordering, All apps,
+Inputs, Home redirect, Amazon Home pause, and clean uninstall. Idle memory ~23 MB PSS.
+Not yet tested on the Fire TV itself.
 
 ## Using it (remote only)
 | Do | How |

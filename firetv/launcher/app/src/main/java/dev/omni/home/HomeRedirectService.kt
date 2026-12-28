@@ -39,7 +39,7 @@ class HomeRedirectService : AccessibilityService() {
     private fun redirect(reason: String) {
         if (Redirect.isPaused(this)) return
         val now = SystemClock.uptimeMillis()
-        if (now - lastRedirect < 500) return
+        if (now - lastRedirect < 1500) return
         lastRedirect = now
         Log.i(TAG, "redirect: $reason")
         startActivity(

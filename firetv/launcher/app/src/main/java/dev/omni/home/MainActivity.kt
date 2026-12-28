@@ -54,8 +54,11 @@ class MainActivity : Activity() {
     private fun render(focus: Int = -1) {
         entries = store.pinned()
         grid.removeAllViews()
+        // Six or fewer apps: 3 big columns. More: 4 smaller columns, scrolling past 8.
+        val wide = entries.size > 6
+        grid.columnCount = if (wide) 4 else 3
         entries.forEachIndexed { i, entry ->
-            val tile = Tiles.make(this, grid, entry, store, 256, 144)
+            val tile = if (wide) Tiles.make(this, grid, entry, store, 184, 104) else Tiles.make(this, grid, entry, store, 240, 135)
             tile.isActivated = i == movingIndex
             tile.setOnClickListener { open(entry) }
             tile.setOnKeyListener { _, code, event ->

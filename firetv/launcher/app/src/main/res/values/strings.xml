@@ -9,7 +9,7 @@
     <string name="stock_home">Amazon Home</string>
     <string name="hint_main">Press ≡ on a tile to move it</string>
     <string name="hint_all">Select opens  ·  ≡ adds or removes from home</string>
-    <string name="not_installed">Not installed · select to get it</string>
+    <string name="not_installed">Not installed</string>
     <string name="moving">Moving: use the arrows, then press Select</string>
     <string name="pinned">Added to home</string>
     <string name="unpinned">Removed from home</string>
