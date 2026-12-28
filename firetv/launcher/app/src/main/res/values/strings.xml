@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Omni Home</string>
+    <string name="redirect_service_label">Omni Home button</string>
+    <string name="redirect_service_desc">Opens Omni Home when the Home button shows the Amazon home screen. Reads no screen content.</string>
+    <string name="inputs">Inputs</string>
+    <string name="all_apps">All apps</string>
+    <string name="settings">Settings</string>
+    <string name="stock_home">Amazon Home</string>
+    <string name="hint_main">Press ≡ on a tile to move it</string>
+    <string name="hint_all">Select opens  ·  ≡ adds or removes from home</string>
+    <string name="not_installed">Not installed · select to get it</string>
+    <string name="moving">Moving: use the arrows, then press Select</string>
+    <string name="pinned">Added to home</string>
+    <string name="unpinned">Removed from home</string>
+    <string name="cant_open">Couldn\'t open %1$s</string>
+    <string name="input_settings">Input settings…</string>
+    <string name="choose_input">Switch input</string>
+    <string name="stock_paused">Amazon Home for 5 minutes</string>
+</resources>
